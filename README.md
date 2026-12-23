@@ -103,7 +103,7 @@ A reusable starting point for building software with AI: a Claude Project plans 
 ## 🛠️ Technical Skills & Experience
 
 * **Programming Languages:** JavaScript, TypeScript, Ruby, Java, C#
-* **Frontend & Mobile:** React, React Native, Expo, Redux, Zustand, HTML, CSS, Material UI, Tailwind CSS, Framer Motion
+* **Frontend & Mobile:** React, React Native, Expo, Redux, Zustand, HTML, CSS, Material UI, Tailwind CSS, Framer Motion, Maestro
 * **Backend:** Ruby on Rails, Node.js, Express, ASP.NET Core MVC, RESTful APIs
 * **Databases & ORM:** PostgreSQL, MySQL, Microsoft SQL Server, Snowflake, Sequelize, Active Record
 * **Cloud, DevOps & Developer Tools:** AWS, Docker, Git, GitHub Actions, CI/CD Pipelines, Unix/Linux, Shell Scripting, Automated Testing
